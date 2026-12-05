@@ -1,4 +1,4 @@
-# JavaScript – Decimal to Binary Converter
+# JavaScript: Decimal to Binary Converter
 
 A small **JavaScript** app that converts a decimal (base-10) number to binary (base-2). Built to practice **functions (methods)**, loops and control structures.
 
@@ -8,7 +8,7 @@ A small **JavaScript** app that converts a decimal (base-10) number to binary (b
 2. The number is divided by 2 repeatedly until the quotient reaches 1
 3. The remainders (0 or 1) from each step make up the binary result
 
-**Example:** 10 → `1010`
+**Example:** 10 -> `1010`
 
 ## What I learned
 
@@ -16,7 +16,7 @@ Functions reduce code clutter and let the same logic run for many different valu
 
 ## Files
 
-- `app4.js` – source code
+- `app4.js`: source code
 
 ## Tech stack
 
